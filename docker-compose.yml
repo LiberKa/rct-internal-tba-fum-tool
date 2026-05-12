@@ -1,0 +1,11 @@
+services:
+  rct-tba-fum-tool:
+    build: .
+    container_name: rct_tba_fum_tool
+    ports:
+      - "8501:8501"
+    environment:
+      APP_PASSWORD: "change-this-password-before-use"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

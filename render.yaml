@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: rct-tba-fum-tool
+    env: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: APP_PASSWORD
+        sync: false
