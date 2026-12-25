@@ -1,7 +1,6 @@
-\
 import sqlite3
+from datetime import UTC, datetime
 from pathlib import Path
-from datetime import datetime
 
 DATA_DIR = Path("data")
 DATA_DIR.mkdir(exist_ok=True)
@@ -121,7 +120,7 @@ def init_db():
 
 
 def now_iso():
-    return datetime.utcnow().isoformat(timespec="seconds")
+    return datetime.now(UTC).replace(tzinfo=None).isoformat(timespec="seconds")
 
 
 def insert_project(data):

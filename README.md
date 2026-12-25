@@ -124,3 +124,26 @@ Phase 3: User accounts, permissions, audit trail, file upload, Excel import
 ```
 
 Do not expose real vendor pricing and customer data in an unprotected public app.
+
+---
+
+# Development
+
+```bash
+pip install -r requirements.txt -r requirements-dev.txt
+pytest -q             # tests
+ruff check .          # lint
+mypy db.py tests      # type check
+```
+
+Project rules, security principles and the "never do" list are in `CLAUDE.md`.
+
+# Technology research
+
+| Path | Content |
+|---|---|
+| `reports/` | Finished research reports |
+| `research_notes/` | Source notes behind each report |
+| `reference/ingot_wafer_tech_watch_2026.csv` | Sourced findings table (one row per finding, with source type, date and verification status) |
+
+`tests/test_tech_watch_reference.py` checks that every row of the findings table has a source URL, a publication date, a source type and a verification status.
