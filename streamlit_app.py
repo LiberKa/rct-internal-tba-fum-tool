@@ -1,17 +1,15 @@
-\
 import io
-from pathlib import Path
 
 import pandas as pd
 import streamlit as st
 
 from db import (
-    init_db,
     get_connection,
-    insert_project,
-    insert_vendor,
+    init_db,
     insert_equipment,
     insert_fum,
+    insert_project,
+    insert_vendor,
 )
 
 st.set_page_config(
